@@ -1,0 +1,34 @@
+{
+  "name": "mcp-cfe-build",
+  "version": "1.0.0",
+  "description": "MCP server for 1C:Enterprise — build / dump / list configuration extensions (.cfe) via ibcmd",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "mcp-cfe-build": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "1c",
+    "1c-enterprise",
+    "cfe",
+    "extension",
+    "ibcmd"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shadkonstantin/mcp-cfe-build.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.1"
+  }
+}
